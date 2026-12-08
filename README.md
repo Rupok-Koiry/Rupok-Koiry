@@ -1,16 +1,19 @@
 <div align="center">
-  <h1>👋 Hi, I'm <a href="https://github.com/Rupok-Koiry">Rupok Koiry</a></h1>
-  <p>🚀 Tech Enthusiast | 💻 Developer | 🎓 Lifelong Learner</p>
+  <h1>👋 Hi, I'm <a href="https://rupok-koiry.vercel.app">Rupok Koiry</a></h1>
+  <p><b>Full Stack Developer</b> · Next.js · React · Node.js · Python · AI</p>
+  <p>📍 Dhaka, Bangladesh · 🌍 Open to remote work</p>
 </div>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 A university student with a deep passion for technology
-- 🌱 Always exploring and learning new technologies
-- 💡 Skilled in **JavaScript**, **Python**, and **PHP**
-- 🤝 Open to collaborations and helping fellow developers
+- 💼 Full Stack Developer with **5 years of experience** building production SaaS and AI products
+- 🤖 Currently building **Bina AI**, a multi-tenant AI platform for tech and cybersecurity training
+- 🧠 Hands-on with **LLMs, RAG, AI agents, MCP, LLM evaluations** and **browser automation**
+- 🛠️ Work across the stack: **TypeScript, React, Next.js, React Native, Node.js** and **Python (Django / FastAPI)**
+- 🎓 B.Sc. in Physics at the University of Dhaka
+- 🤝 Open to remote full-time roles, contracts and collaborations
 
 ---
 
@@ -18,40 +21,65 @@
 
 <div align="center">
 
-| 🌐 Frontend                                                                                          | 🖥️ Backend                                                                                  | 🎨 Design                                                                                     | 🔧 Tools                                                                                    | 🗄️ Database                                                                             |
-|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)    | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)  | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) | ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) | ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white) | ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)    | ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
-| ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)    | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) | ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) | ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) | ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) | ![Material-UI](https://img.shields.io/badge/-Material--UI-0081CB?style=flat-square&logo=material-ui&logoColor=white) | ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,python,django,fastapi,graphql&perline=12" alt="Languages and frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,mysql,redis,supabase,docker,aws,githubactions,vercel,git,jest&perline=12" alt="Databases and tools" />
 
 </div>
+
+| Area | Skills |
+|---|---|
+| 🌐 **Frontend & Mobile** | TypeScript, JavaScript, React, Next.js, React Native, Redux Toolkit, React Query, Zustand, Tailwind CSS, Shadcn UI |
+| 🖥️ **Backend** | Node.js, Express.js, Python, Django, FastAPI, REST APIs, GraphQL, Socket.IO |
+| 🤖 **AI & Automation** | LLM Integration, RAG, AI Agents, MCP, LLM Evaluations, Vector Search, Playwright, Puppeteer |
+| 🗄️ **Databases** | MongoDB, Mongoose, PostgreSQL, Neon, Drizzle ORM, Prisma, MySQL, Redis, OpenSearch, Vector DBs |
+| 🔧 **DevOps & Tools** | Git, GitHub Actions (CI/CD), Docker, AWS, Vercel, Netlify, Render, Cloudinary, Postman, Jest |
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 [Bina AI](https://bina-ai.io/): AI-Powered Tech & Cybersecurity Training Platform
+Multi-tenant platform with AI course generation, AI grading, face-detection proctored exams, multi-model AI chat, semantic search and isolated hands-on labs (Linux/PowerShell terminals, SIEM/SOC and network simulators, code playground).
+<br/>`React` `Node.js` `Express.js` `MongoDB` `Redis` `OpenSearch` `Docker` `LLM APIs`
+
+### ⚽ [Kit Club](https://www.kitclub4u.com/): Full-Stack Football Jersey E-Commerce Platform
+Race-safe checkout, signed-cookie guest orders, webhook/cron-synced courier tracking, and an admin dashboard with omnichannel orders, PDF invoices, user roles and revenue analytics.
+<br/>`Next.js` `TypeScript` `PostgreSQL (Neon)` `Drizzle ORM` `Auth.js` `Resend` `Vercel`
+
+### 🕊️ [LifeCloud](https://www.lifecloud-qr.com/): A New Home for the Afterlife
+Memorial platform with personal profiles, multimedia galleries, events, real-time updates and secure payments.
+<br/>`React` `Redux Toolkit` `Node.js` `Express.js` `MongoDB` `Mongoose`
+
+---
+
+## 💼 Experience
+
+| Company | Role | Period |
+|---|---|---|
+| **Bina AI** | Full Stack Developer | June 2023 – Present |
+| **LifeCloud QR** | MERN Developer | July 2022 – May 2023 |
+| **Use Node** | Backend Developer | March 2022 – July 2023 |
+| **Fiverr** | Freelance Web Developer (Level 1 Seller) | January 2022 – March 2023 |
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Rupok-Koiry&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Rupok's GitHub stats" height="180px" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Rupok-Koiry&layout=compact&langs_count=8&theme=tokyonight" alt="Rupok's GitHub languages" height="180px" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Rupok-Koiry&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Rupok's GitHub stats" height="170px" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Rupok-Koiry&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Rupok's top languages" height="170px" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=Rupok-Koiry&theme=tokyonight&hide_border=true" alt="Rupok's GitHub streak" height="170px" />
 </div>
-
----
-
-## 🏆 Achievements
-
-- 🏅 Contributed to open-source projects
-- 🎉 Deployed high-traffic applications successfully
-- 📚 Consistently learning and improving my skills
 
 ---
 
 ## 🎯 Current Focus
 
-- 🔍 Exploring **microservices architecture**
-- 📱 Advancing in **mobile app development**
-- 🧠 Diving into **AI and machine learning**
+- 🤖 Building reliable **AI agents** with tool calling, MCP and **LLM evaluations**
+- 🐍 Shipping backend services with **Python (FastAPI / Django)** alongside Node.js
+- 📱 Building cross-platform apps with **React Native**
 
 ---
 
@@ -67,6 +95,9 @@
 ## 📬 Get in Touch
 
 <div align="center">
+  <a href="https://rupok-koiry.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/rupok-koiry" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
